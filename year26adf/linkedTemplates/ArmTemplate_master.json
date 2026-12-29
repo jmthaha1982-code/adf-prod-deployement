@@ -11,9 +11,17 @@
 			"type": "secureString",
 			"metadata": "Secure string for 'accountKey' of 'ls_az_storage_access'"
 		},
+		"ls_dev_Databricks_accessToken": {
+			"type": "secureString",
+			"metadata": "Secure string for 'accessToken' of 'ls_dev_Databricks'"
+		},
 		"ls_az_storage_access_properties_typeProperties_url": {
 			"type": "string",
 			"defaultValue": "https://year2026sa.dfs.core.windows.net/"
+		},
+		"ls_dev_Databricks_properties_typeProperties_existingClusterId": {
+			"type": "string",
+			"defaultValue": "1226-094016-wcweucgy"
 		},
 		"containerUri": {
 			"type": "string",
@@ -45,8 +53,14 @@
 					"ls_az_storage_access_accountKey": {
 						"value": "[parameters('ls_az_storage_access_accountKey')]"
 					},
+					"ls_dev_Databricks_accessToken": {
+						"value": "[parameters('ls_dev_Databricks_accessToken')]"
+					},
 					"ls_az_storage_access_properties_typeProperties_url": {
 						"value": "[parameters('ls_az_storage_access_properties_typeProperties_url')]"
+					},
+					"ls_dev_Databricks_properties_typeProperties_existingClusterId": {
+						"value": "[parameters('ls_dev_Databricks_properties_typeProperties_existingClusterId')]"
 					}
 				}
 			},

@@ -8,8 +8,14 @@
 		"ls_az_storage_access_accountKey": {
 			"value": ""
 		},
+		"ls_dev_Databricks_accessToken": {
+			"value": ""
+		},
 		"ls_az_storage_access_properties_typeProperties_url": {
 			"value": "https://year2026sa.dfs.core.windows.net/"
+		},
+		"ls_dev_Databricks_properties_typeProperties_existingClusterId": {
+			"value": "1226-094016-wcweucgy"
 		},
 		"containerUri": {
 			"value": ""
