@@ -58,7 +58,7 @@
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
-						"activity": "Get Metadata1",
+						"activity": "Get Metadata12",
 						"dependencyConditions": [
 							"Succeeded"
 						]
