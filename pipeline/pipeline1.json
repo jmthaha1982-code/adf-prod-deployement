@@ -76,7 +76,7 @@
 					"notebookPath": "/Users/thas_noor@zohomail.in/dev/nb_test",
 					"baseParameters": {
 						"availablefiles": {
-							"value": "@activity('Get Metadata1').output.itemName",
+							"value": "@activity('Get Metadata12').output.itemName",
 							"type": "Expression"
 						}
 					}
