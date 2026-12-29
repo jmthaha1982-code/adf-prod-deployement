@@ -7,6 +7,12 @@
     },
     "ls_az_storage_access_properties_typeProperties_url": {
       "value":"https://year26saprd.dfs.core.windows.net/"
+    },
+   "ls_dev_Databricks_properties_typeProperties_domain": {
+      "value": "https://adb-7405614341448005.5.azuredatabricks.net"
+    },
+    "ls_dev_Databricks_properties_typeProperties_existingClusterId": {
+      "value": "1229-193605-02ucjdsy"
     }
   }
 }
