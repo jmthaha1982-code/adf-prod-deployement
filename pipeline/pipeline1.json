@@ -17,7 +17,7 @@
 				}
 			},
 			{
-				"name": "Get Metadata12",
+				"name": "Get Metadata1",
 				"type": "GetMetadata",
 				"dependsOn": [
 					{
@@ -58,7 +58,7 @@
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
-						"activity": "Get Metadata12",
+						"activity": "Get Metadata1",
 						"dependencyConditions": [
 							"Succeeded"
 						]
@@ -73,13 +73,7 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
-					"notebookPath": "/Users/thas_noor@zohomail.in/dev/nb_test",
-					"baseParameters": {
-						"availablefiles": {
-							"value": "@activity('Get Metadata12').output.itemName",
-							"type": "Expression"
-						}
-					}
+					"notebookPath": "/Users/thas_noor@zohomail.in/dev/nb_test"
 				},
 				"linkedServiceName": {
 					"referenceName": "ls_dev_Databricks",
