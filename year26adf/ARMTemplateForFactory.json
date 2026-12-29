@@ -128,16 +128,6 @@
 				"policy": {
 					"elapsedTimeMetric": {}
 				},
-				"parameters": {
-					"pcontainer": {
-						"type": "string",
-						"defaultValue": "bronze"
-					},
-					"folder": {
-						"type": "string",
-						"defaultValue": "raw"
-					}
-				},
 				"annotations": []
 			},
 			"dependsOn": [
