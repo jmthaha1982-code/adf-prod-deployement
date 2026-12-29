@@ -35,3 +35,4 @@ jobs:
           parameters: >
             ./config/deployment/prod-parameters.json
             ls_az_storage_access_accountKey=${{ secrets.PROD_ADLS1_KEY }}
+            ls_dev_Databricks_accessToken=${{ secrets.PROD_DBX_TOKEN }}
